@@ -1,5 +1,7 @@
 <div align="center">
 
+**English** | [简体中文](README.zh-CN.md)
+
 <a href="https://github.com/GameDev-Toolkit/awesome-GameDev-tool">
   <img src="image/awesome-GameDev-tool.jpg" alt="Awesome GameDev Tools — a curated list of tools for every stage of game development" width="100%">
 </a>

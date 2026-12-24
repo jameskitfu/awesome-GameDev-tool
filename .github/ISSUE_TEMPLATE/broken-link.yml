@@ -1,12 +1,12 @@
-name: Broken or outdated link
-description: Report a link that is dead, moved or no longer relevant
+name: "Broken or outdated link / 失效或过时链接"
+description: "Report a dead, moved or outdated link / 报告失效、迁移或过时的链接"
 title: "Dead link: "
 labels: ["broken link"]
 body:
   - type: input
     id: url
     attributes:
-      label: The link as it appears in the list
+      label: "The link as it appears in the list / 清单中的原链接"
       placeholder: https://example.com
     validations:
       required: true
@@ -14,18 +14,18 @@ body:
   - type: input
     id: replacement
     attributes:
-      label: Replacement link (if you know it)
+      label: "Replacement link (if known) / 新链接（如已知）"
       placeholder: https://example.com/new-page
 
   - type: input
     id: location
     attributes:
-      label: Where is it?
-      description: Section name, or the line from the list.
-      placeholder: 3.1 Pixel Art Editors
+      label: "Where is it? / 在哪个分类？"
+      description: "Section name or line from the list. / 分类名称或清单中的条目原文。"
+      placeholder: "3.1 Pixel Art Editors / 像素画编辑器"
 
   - type: textarea
     id: details
     attributes:
-      label: What happens when you open it?
-      placeholder: Returns 404, or the project was archived in 2024.
+      label: "What happens when you open it? / 打开时出现什么问题？"
+      placeholder: "Returns 404, or the project was archived. / 返回 404，或项目已归档。"
