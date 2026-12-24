@@ -160,7 +160,7 @@ PR 标题可采用 `Add <Tool>` 或 `Fix <what>`，并用一两句话说明你�
 
 ## 暂时不方便提交 PR？
 
-没问题。也可以[创建 Issue](https://github.com/jameskitfu/awesome-GameDev-tool/issues/new/choose)，提供工具或失效链接，社区成员可以协助将其整理成 PR。不过，在 GitHub 上直接改一行通常比填写 Issue 更省事。
+没问题。也可以[在原项目创建 Issue](https://github.com/GameDev-Toolkit/awesome-GameDev-tool/issues/new/choose)，提供工具或失效链接，社区成员可以协助将其整理成 PR。不过，在 GitHub 上直接改一行通常比填写 Issue 更省事。
 
 ## 社区行为准则
 
