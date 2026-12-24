@@ -1,12 +1,12 @@
-name: Suggest a tool
-description: Recommend a game development tool that should be on the list
+name: "Suggest a tool / 推荐工具"
+description: "Recommend a game development tool / 推荐值得收录的游戏开发工具"
 title: "Add: "
 labels: ["suggestion"]
 body:
   - type: input
     id: name
     attributes:
-      label: Tool name
+      label: "Tool name / 工具名称"
       placeholder: LDtk
     validations:
       required: true
@@ -14,8 +14,8 @@ body:
   - type: input
     id: url
     attributes:
-      label: Link
-      description: Canonical HTTPS link, no tracking parameters.
+      label: "Link / 官方链接"
+      description: "Canonical HTTPS link, no tracking parameters. / 使用规范 HTTPS 链接，不含追踪参数。"
       placeholder: https://ldtk.io
     validations:
       required: true
@@ -23,58 +23,58 @@ body:
   - type: textarea
     id: description
     attributes:
-      label: What does it do?
-      description: One sentence, the same style as the list.
-      placeholder: Modern, friendly level editor with auto-layers, entities and a JSON format.
+      label: "What does it do? / 工具用途是什么？"
+      description: "One factual sentence in English or Chinese; maintainers can help with translation. / 用一句客观的中文或英文介绍，维护者可协助翻译。"
+      placeholder: "Level editor with auto-layers and entities. / 支持自动图层和实体的关卡编辑器。"
     validations:
       required: true
 
   - type: dropdown
     id: category
     attributes:
-      label: Category
+      label: "Category / 分类"
       options:
-        - "1. Game Engines"
-        - "2. Frameworks and Libraries"
-        - "3. 2D Art and Pixel Art"
-        - "4. 3D Art and Modeling"
-        - "5. VFX, Shaders and Rendering"
-        - "6. Level Design and World Building"
-        - "7. Audio and Music"
-        - "8. Assets, Textures and Icons"
-        - "9. Animation, Cinematics and Video"
-        - "10. Narrative, Dialogue and Writing"
-        - "11. Game Design and Prototyping"
-        - "12. Fantasy Consoles and Retro Dev"
-        - "13. AI and Procedural Generation"
-        - "14. Multiplayer, Networking and Backend"
-        - "15. Analytics, LiveOps and Monetization"
-        - "16. Publishing, Stores and Marketing"
-        - "17. QA, Debugging and Profiling"
-        - "18. Build, CI/CD and Version Control"
-        - "19. Programming Tools and IDEs"
-        - "20. Core Libraries, Physics and Math"
-        - "21. Localization and Accessibility"
-        - "22. Learning and Documentation"
-        - "23. Communities, News and Game Jams"
-        - "24. Everyday Utilities"
-        - "Not sure / new category"
+        - "1. Game Engines / 游戏引擎"
+        - "2. Frameworks and Libraries / 框架与开发库"
+        - "3. 2D Art and Pixel Art / 2D 美术与像素画"
+        - "4. 3D Art and Modeling / 3D 美术与建模"
+        - "5. VFX, Shaders and Rendering / 视觉特效、着色器与渲染"
+        - "6. Level Design and World Building / 关卡设计与世界构建"
+        - "7. Audio and Music / 音频与音乐"
+        - "8. Assets, Textures and Icons / 素材、纹理与图标"
+        - "9. Animation, Cinematics and Video / 动画、过场动画与视频"
+        - "10. Narrative, Dialogue and Writing / 叙事、对白与写作"
+        - "11. Game Design and Prototyping / 游戏设计与原型制作"
+        - "12. Fantasy Consoles and Retro Dev / 幻想游戏机与复古开发"
+        - "13. AI and Procedural Generation / AI 与程序化生成"
+        - "14. Multiplayer, Networking and Backend / 多人联机、网络与后端"
+        - "15. Analytics, LiveOps and Monetization / 数据分析、长线运营与商业化"
+        - "16. Publishing, Stores and Marketing / 发行、商店与营销"
+        - "17. QA, Debugging and Profiling / 质量保证、调试与性能分析"
+        - "18. Build, CI/CD and Version Control / 构建、CI/CD 与版本控制"
+        - "19. Programming Tools and IDEs / 编程工具与 IDE"
+        - "20. Core Libraries, Physics and Math / 核心库、物理与数学"
+        - "21. Localization and Accessibility / 本地化与无障碍"
+        - "22. Learning and Documentation / 学习资源与文档"
+        - "23. Communities, News and Game Jams / 社区、资讯与 Game Jam"
+        - "24. Everyday Utilities / 日常实用工具"
+        - "Not sure / new category / 不确定或新分类"
     validations:
       required: true
 
   - type: input
     id: tags
     attributes:
-      label: Tags
-      description: Any of OSS, FREE, FREEMIUM, PAID, WEB, AI.
+      label: "Tags / 标签"
+      description: "Any of OSS, FREE, FREEMIUM, PAID, WEB, AI. / 选择适用的英文标签（参见 README 标签说明）。"
       placeholder: OSS FREE
 
   - type: checkboxes
     id: checks
     attributes:
-      label: Checks
+      label: "Checks / 提交前检查"
       options:
-        - label: The link opens and is not a duplicate of an existing entry
+        - label: "The link opens and is not a duplicate / 链接可正常打开，且未重复收录"
           required: true
-        - label: I have used this tool, or verified that it works today
+        - label: "I have used or verified this tool today / 我使用过该工具，或已验证其可以正常使用"
           required: false

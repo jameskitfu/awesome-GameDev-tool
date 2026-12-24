@@ -1,5 +1,7 @@
 <div align="center">
 
+**English** | [简体中文](CONTRIBUTING.zh-CN.md)
+
 <img src="image/line-svg-3D444D-alg.svg" alt="" width="100%">
 
 # Contributing to awesome-GameDev-tool
@@ -26,6 +28,13 @@ stuff if needed, and merges.
 
 That's it. CI checks your link automatically, and a maintainer merges it. If the line is not
 perfect, we will polish it in review — bad formatting is never a reason to close a PR.
+
+## Bilingual maintenance
+
+Keep [README.md](README.md) and [README.zh-CN.md](README.zh-CN.md) in sync when adding,
+removing, moving or updating tools. Preserve tool names, URLs, section numbers, order and tags;
+translate descriptions idiomatically. Use stable English anchors in the Chinese index and run
+`python3 scripts/check_localization.py` before submitting. Chinese-language contributions are welcome.
 
 ## The entry format
 
